@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#fff8e7">
+  <meta name="description" content="Eggless cakes, cookies, breads and homemade desserts by Cakeookie in Ottawa and Stittsville, Ontario.">
+  <title>Cakeookie | Eggless Cakes, Cookies & More</title>
+  <style>
+    :root{--cream:#f7f4ee;--paper:#fffefa;--ink:#29251f;--muted:#766f65;--line:#e8e1d6;--accent:#8b6048;--accent-dark:#68432f;--sage:#a6a995}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:var(--cream);color:var(--ink);font-family:Arial,Helvetica,sans-serif;line-height:1.6}
+    a{color:inherit;text-decoration:none} .wrap{width:min(1160px,calc(100% - 44px));margin:auto}
+    .topline{border-bottom:1px solid var(--line);font-size:11px;letter-spacing:.16em;text-transform:uppercase;text-align:center;padding:10px;color:var(--muted)}
+    header{background:rgba(247,244,238,.94);position:sticky;top:0;z-index:5;border-bottom:1px solid var(--line);backdrop-filter:blur(12px)}
+    .nav{height:76px;display:flex;align-items:center;justify-content:space-between;gap:24px}
+    .brand{font-family:Georgia,serif;font-size:29px;letter-spacing:-1.5px;font-weight:bold}.brand span{color:var(--accent)}
+    nav{display:flex;align-items:center;gap:30px;font-size:13px;color:#514b43} nav a:hover{color:var(--accent)}
+    .nav-cta,.btn{display:inline-flex;align-items:center;justify-content:center;background:var(--ink);color:white;padding:13px 20px;border-radius:3px;font-size:12px;letter-spacing:.08em;text-transform:uppercase;transition:.2s}
+    .nav-cta:hover,.btn:hover{background:var(--accent-dark);transform:translateY(-1px)}
+    .hero{display:grid;grid-template-columns:1fr 1.02fr;gap:6%;align-items:center;padding:66px 0 76px}
+    .eyebrow{font-size:11px;letter-spacing:.2em;text-transform:uppercase;color:var(--accent);font-weight:bold}
+    h1,h2,h3{font-family:Georgia,'Times New Roman',serif;font-weight:normal;line-height:1.12}
+    h1{font-size:clamp(46px,6vw,76px);letter-spacing:-2.5px;margin:20px 0}
+    .hero p{color:var(--muted);font-size:16px;max-width:440px;margin:0 0 28px}
+    .hero-image{height:520px;position:relative;overflow:hidden;background:#e8dfd2}
+    .hero-image img{width:100%;height:100%;object-fit:cover;display:block}
+    .image-note{position:absolute;bottom:18px;left:18px;background:rgba(255,254,250,.92);padding:12px 16px;font:italic 15px Georgia,serif}
+    .small-links{display:flex;gap:22px;margin-top:22px;font-size:12px;color:var(--muted)}.small-links a{text-decoration:underline;text-underline-offset:4px}
+    section{padding:76px 0}.section-head{text-align:center;max-width:620px;margin:0 auto 38px}.section-head h2{font-size:clamp(34px,4vw,48px);margin:12px 0}.section-head p{color:var(--muted);margin:0}
+    .products{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+    .product{background:var(--paper);border:1px solid var(--line)}.product img{width:100%;height:270px;object-fit:cover;display:block}.product-copy{padding:20px 21px 23px}.product h3{font-size:25px;margin:0 0 7px}.product p{font-size:13px;color:var(--muted);margin:0}
+    .story{background:#eeebe3}.story-grid{display:grid;grid-template-columns:1fr 1fr;gap:8%;align-items:center}.story-image{height:430px;background:#ddd}.story-image img{width:100%;height:100%;object-fit:cover}.story h2{font-size:clamp(36px,4vw,52px);margin:14px 0 18px}.story p{color:var(--muted);font-size:15px}
+    .promise{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-top:34px}.promise div{background:var(--cream);padding:24px;text-align:center}.promise strong{display:block;font:22px Georgia,serif;margin-bottom:5px}.promise span{font-size:12px;color:var(--muted)}
+    .order{background:var(--accent-dark);color:#fff;text-align:center}.order .eyebrow{color:#e4c8b2}.order h2{font-size:clamp(38px,5vw,58px);margin:15px 0}.order p{color:#e9ddd4;max-width:570px;margin:0 auto 26px}.order .btn{background:#fff;color:var(--ink)}.order .btn:hover{background:#eee6dc}
+    .faq{max-width:760px;margin:auto}.faq details{border-bottom:1px solid var(--line);padding:19px 0}.faq summary{cursor:pointer;font:20px Georgia,serif}.faq details p{color:var(--muted);font-size:14px}
+    footer{padding:42px 0 26px;background:#25221e;color:#f8f4ed}.footer-row{display:flex;justify-content:space-between;gap:30px;align-items:flex-start}.footer-brand{font:30px Georgia,serif}.footer-brand span{color:#d6b49a}.footer-text{color:#c8c0b5;font-size:13px;max-width:340px}.footer-links{display:flex;gap:20px;font-size:13px}.copyright{border-top:1px solid #49443d;margin-top:32px;padding-top:18px;color:#aaa196;font-size:11px}
+    @media(max-width:760px){.wrap{width:min(100% - 32px,560px)}.nav{height:68px}.brand{font-size:25px}nav{display:none}.hero{grid-template-columns:1fr;padding:44px 0 55px;gap:30px}.hero-image{height:380px}h1{font-size:54px}.products{grid-template-columns:1fr}.product img{height:280px}section{padding:58px 0}.story-grid{grid-template-columns:1fr;gap:30px}.story-image{height:330px}.promise{grid-template-columns:1fr}.footer-row{flex-direction:column}.footer-links{flex-wrap:wrap}}
+  
+:root{--cream:#fff8e7;--paper:#fff;--ink:#39223e;--muted:#60465f;--line:#e7c8d8;--accent:#b52c59;--accent-dark:#8d2149}
+body{font-family:Arial,Helvetica,sans-serif} .topline{background:#ffdb59;color:#39223e;font-weight:bold;border:0} header{background:#fff8e7f5}.brand,.footer-brand{font-family:'Arial Rounded MT Bold',Arial,sans-serif;font-weight:900;letter-spacing:-2px}.brand span{color:#d32d65}nav{color:var(--ink)}
+h1,h2,h3{font-family:'Arial Rounded MT Bold','Trebuchet MS',Arial,sans-serif;font-weight:900;letter-spacing:-1.8px} h1{color:#39223e;font-size:clamp(48px,7vw,88px);line-height:.99}h1 em{font-style:normal;color:#b52c59} .hero{position:relative;padding-top:60px}.hero-image{border-radius:48% 48% 24px 24px;border:5px solid #39223e;box-shadow:12px 12px 0 #ffb9ce; background:#ffb9ce}.image-note{background:#ffdb59;color:#39223e;border:2px solid #39223e;border-radius:30px;font:bold 14px Arial;transform:rotate(-3deg)}
+.nav-cta,.btn{background:#b52c59;border:2px solid #39223e;border-radius:999px;box-shadow:3px 4px 0 #39223e;font-weight:bold;letter-spacing:.02em;text-transform:none;font-size:14px}.btn:hover,.nav-cta:hover{background:#8d2149;transform:translateY(-2px)}.eyebrow{letter-spacing:.12em}.small-links{font-weight:bold}.section-head h2{color:#39223e}
+#goodies{background:#ffd3e2;border-top:2px solid #39223e;border-bottom:2px solid #39223e}.products{gap:24px}.product{border:2px solid #39223e;border-radius:24px;overflow:hidden;box-shadow:5px 6px 0 #39223e;transition:transform .2s}.product:hover{transform:translateY(-5px)}.product:nth-child(1){background:#ffdb59}.product:nth-child(2){background:#bcebe0}.product:nth-child(3){background:#e1d2ff}.product-copy{padding:25px}.product h3{font-size:32px}.product p{color:#39223e}.product img{border-bottom:2px solid #39223e}
+.story{background:#bcebe0}.story-image{border:3px solid #39223e;border-radius:28px;overflow:hidden;box-shadow:8px 8px 0 #39223e}.promise{gap:16px;background:none;border:0}.promise div{border:2px solid #39223e;border-radius:22px;background:#ffdb59}.promise div:nth-child(2){background:#ffd3e2}.promise div:nth-child(3){background:#e1d2ff}.promise strong{font:bold 22px 'Trebuchet MS',Arial}.order{background:#e1d2ff;color:#39223e;border-block:2px solid #39223e}.order .eyebrow,.order p{color:#60465f}.order .btn{background:#ffdb59;color:#39223e}.order .btn:hover{background:#ffd3e2}.faq details{border:2px solid #39223e;border-radius:16px;background:white;margin-bottom:12px;padding:18px}.faq summary{font:bold 18px 'Trebuchet MS',Arial}footer{background:#39223e}.footer-brand span{color:#ffdb59}.footer-text,.copyright{color:#f0dce8}.btn:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid #176e64;outline-offset:4px}@media(max-width:760px){h1{font-size:clamp(46px,12vw,65px)}.hero-image{height:340px;box-shadow:6px 6px 0 #ffb9ce}.products{gap:24px}.promise{gap:12px}.nav-cta{font-size:12px;padding:10px 12px}}@media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+.photo-gallery{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:22px}.photo-gallery figure{margin:0;border:2px solid #39223e;border-radius:20px;overflow:hidden;background:#ffd3e2;box-shadow:4px 4px 0 #39223e}.photo-gallery img{width:100%;aspect-ratio:4/3;object-fit:cover;display:block}.photo-gallery figcaption{padding:12px;font-weight:bold}.story-image img{object-position:center 30%}.hero-image img{object-position:center 45%}</style>
+</head>
+<body>
+  <div class="topline">Small-batch baking · Ottawa & Stittsville, Ontario</div>
+  <header><div class="wrap nav">
+    <a class="brand" href="#home">cakeookie<span> 😋</span></a>
+    <nav aria-label="Main navigation"><a href="#goodies">Our goodies</a><a href="#story">Our story</a><a href="#faq">FAQs</a></nav>
+    <a class="nav-cta" href="#order">Order / enquire</a>
+  </div></header>
+
+  <main id="home">
+    <div class="wrap hero">
+      <div>
+        <div class="eyebrow">100% eggless • 100% joy</div>
+        <h1>Life is sweeter<br>with <em>Cakeookie.</em></h1>
+        <p>Thoughtful, homemade bakes made eggless and full of flavour. From celebration cakes to the little treats that make an ordinary day feel special.</p>
+        <a class="btn" href="#order">Explore & order</a>
+        <div class="small-links"><a href="#goodies">Browse the goodies</a><a href="#story">Meet Cakeookie</a></div>
+      </div>
+      <div class="hero-image">
+        <img src="images/fruit-cake.jpg" alt="Fresh fruit cake">
+        <div class="image-note">Made with care, shared with joy.</div>
+      </div>
+    </div>
+
+    <section id="goodies">
+      <div class="wrap">
+        <div class="section-head"><div class="eyebrow">From our kitchen</div><h2>Meet your new favourite treats!</h2><p>Discover the kind of bakes we love making. Get in touch for current flavours, availability and custom requests.</p></div>
+        <div class="products">
+          <article class="product"><img src="images/chocolate-cake.jpg" alt="Chocolate cake"><div class="product-copy"><h3>Cakes</h3><p>Celebration cakes, chocolate favourites, fresh fruit cakes and custom creations.</p></div></article>
+          <article class="product"><img src="images/cookies.jpg" alt="Homemade cookies"><div class="product-copy"><h3>Cookies</h3><p>Comforting classics and playful flavour combinations, baked in small batches.</p></div></article>
+          <article class="product"><img src="images/pastries.jpg" alt="Pineapple pastries"><div class="product-copy"><h3>Pastries, breads & more</h3><p>Indian-style pastries, homemade loaves, seasonal bakes and sweet treats worth slowing down for.</p></div></article>
+        </div>
+      </div>
+    </section>
+
+    <section id="gallery" style="background:#fff8e7"><div class="wrap"><div class="section-head"><div class="eyebrow">Real bakes, real joy</div><h2>Fresh from our kitchen</h2><p>A little peek at our homemade creations.</p></div><div class="photo-gallery"><figure><a href="images/chocolate-cake.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/chocolate-cake.jpg" alt="Chocolate cake"></a><figcaption>Chocolate cake</figcaption></figure><figure><a href="images/chocolate-detail.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/chocolate-detail.jpg" alt="Chocolate cake — top view"></a><figcaption>Chocolate cake — top view</figcaption></figure><figure><a href="images/cherry-cake.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/cherry-cake.jpg" alt="Cherry and chocolate cake"></a><figcaption>Cherry and chocolate cake</figcaption></figure><figure><a href="images/rose-cake.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/rose-cake.jpg" alt="Rose-decorated cake"></a><figcaption>Rose-decorated cake</figcaption></figure><figure><a href="images/cookies.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/cookies.jpg" alt="Homemade cookies"></a><figcaption>Homemade cookies</figcaption></figure><figure><a href="images/fruit-cake.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/fruit-cake.jpg" alt="Fresh fruit cake"></a><figcaption>Fresh fruit cake</figcaption></figure><figure><a href="images/pastries.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/pastries.jpg" alt="Pineapple pastries"></a><figcaption>Pineapple pastries</figcaption></figure><figure><a href="images/chocolate-drip.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/chocolate-drip.jpg" alt="Chocolate drip cake"></a><figcaption>Chocolate drip cake</figcaption></figure><figure><a href="images/special.jpg" target="_blank" rel="noopener"><img loading="lazy" src="images/special.jpg" alt="Cakeookie special"></a><figcaption>Cakeookie special</figcaption></figure></div></div></section>
+<section class="story" id="story"><div class="wrap story-grid">
+      <div class="story-image"><img src="images/baker.jpg" alt="Home baker holding a celebration cake"></div>
+      <div><div class="eyebrow">A little about us</div><h2>From our home kitchen to your happy moments.</h2><p>Cakeookie began with a love for baking and the simple joy of sharing something delicious. Since 2021, we've been creating homemade treats for family and friends—and we're excited to share that joy with more of our community.</p><p>Our bakes are eggless, made with care, and inspired by the flavours and little details that make a treat memorable.</p><a class="btn" href="https://www.instagram.com/cakeookie?jplx=OXJpcHE1d3c4YmVo&utm_source=qr" target="_blank" rel="noopener">Say hello</a></div>
+    </div></section>
+
+    <section><div class="wrap">
+      <div class="section-head"><div class="eyebrow">The Cakeookie touch</div><h2>Little bites. Big smiles.</h2></div>
+      <div class="promise"><div><strong>Eggless baking</strong><span>Delicious bakes, made without eggs.</span></div><div><strong>Made with care</strong><span>Homemade treats with attention to detail.</span></div><div><strong>Made for sharing</strong><span>For celebrations, gifting and everyday joy.</span></div></div>
+    </div></section>
+
+    <section class="order" id="order"><div class="wrap"><div class="eyebrow">Have something in mind?</div><h2>Let's make it a little sweeter.</h2><p>Choose how you'd like to send your order enquiry. We'll confirm flavours, availability, pricing and pickup details with you.</p><div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn" href="#order" data-pending="true" target="_blank" rel="noopener">Order request form</a><a class="btn" href="#order" data-pending="true" target="_blank" rel="noopener">Chat on WhatsApp</a></div><p style="font-size:11px;margin-top:18px">Online order links coming soon. For now, <a style="text-decoration:underline" href="https://www.instagram.com/cakeookie?jplx=OXJpcHE1d3c4YmVo&utm_source=qr">message us on Instagram</a>.</p></div></section>
+
+    <section id="faq"><div class="wrap"><div class="section-head"><div class="eyebrow">Good to know</div><h2>A few quick answers.</h2></div>
+      <div class="faq">
+        <details><summary>Are your products eggless?</summary><p>Yes. Cakeookie focuses on eggless baking.</p></details>
+        <details><summary>Can I request a custom cake?</summary><p>Yes—send us a message with your occasion, preferred size, flavour and date. We'll confirm what is possible.</p></details>
+        <details><summary>Where are you located?</summary><p>Cakeookie serves customers in the Ottawa and Stittsville, Ontario area. Pickup details are shared when an order is confirmed.</p></details>
+        <details><summary>How do I place an order?</summary><p>Message us through Instagram to discuss your order, timing and availability. An order is confirmed only after we reply.</p></details>
+      </div>
+    </div></section>
+  </main>
+  <footer><div class="wrap">
+    <div class="footer-row"><div><div class="footer-brand">cakeookie<span> 😋</span></div><p class="footer-text">Eggless cakes, cookies, breads and more. Homemade in the Ottawa / Stittsville area.</p></div>
+      <div class="footer-links"><a href="#goodies">Goodies</a><a href="#story">Our story</a><a href="#order">Order</a><a href="https://www.instagram.com/cakeookie?jplx=OXJpcHE1d3c4YmVo&utm_source=qr" target="_blank" rel="noopener">Instagram ↗</a></div>
+    </div><div class="copyright">© <span id="year"></span> Cakeookie. Baked with love.</div>
+  </div></footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear(); document.querySelectorAll('[data-pending]').forEach(a=>{a.setAttribute('aria-disabled','true');a.style.opacity='.65';a.addEventListener('click',e=>e.preventDefault());});</script>
+</body>
+</html>
