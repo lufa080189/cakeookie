@@ -1,0 +1,1 @@
+Upload all files and images folders to your hosting root. Start at index.html. Product descriptions are based on Instagram captions; verify names, allergens, pricing and availability before publishing. Instagram enquiry links are active; WhatsApp and Google Form are pending. No private export files included.
